@@ -1,4 +1,69 @@
-.env
-env
-.ipynb_checkpoints
-__pycache__
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# MLflow
+mlruns/
+mlflow.db
+*.db
+
+# DVC
+.dvc/cache
+.dvc/tmp
+
+# Data files (tracked by DVC)
+data/raw/*.json
+data/processed/*.csv
+!data/raw/intents.json
+
+# Model artifacts
+*.pkl
+*.joblib
+models/
+
+# Evaluation outputs
+confusion_matrix.png
+eval_classification_report.json
+classification_report.txt
+
+# Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
