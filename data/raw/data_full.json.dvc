@@ -1,0 +1,5 @@
+outs:
+- md5: 30c29dc6ab78edf3b5dfa640be204cde
+  size: 2495390
+  hash: md5
+  path: data_full.json
